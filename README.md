@@ -3,7 +3,7 @@
 A command-line coffee machine simulator made with Python. It takes your order, checks the machine's resources, processes coin payment, and gives back your change.
 
 # Features
-- Choose from 3 drinks: DRINK 1, DRINK 2, DRINK 3
+- Choose from 3 drinks: Latte, Cappuccino, Espresso
 - Type `report` to see the remaining resources (water, milk, coffee, money)
 - Type `off` to turn the machine off
 - Pay with pennies, nickels, dimes, and quarters
